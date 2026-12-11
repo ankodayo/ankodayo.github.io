@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2.6in" height="2.73in" viewBox="0 0 200 210">
+  <!-- L1 card: Z1 (RESIDUE) -->
+  <rect width="200" height="210" fill="#faf5ec"/>
+  <text x="12" y="20" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#9b3fb0">Z1</text>
+  <g transform="translate(15,10) scale(0.85)">
+<g transform="translate(52,60) rotate(-45)"><circle cx="0" cy="0" r="12.75" fill="#9b3fb0"/><path d="M -25.5 -11.9 Q -5.1 -28.9 18.7 -20.4" fill="none" stroke="#9b3fb0" stroke-width="4.25" stroke-linecap="round"/><path d="M 25.5 11.9 Q 5.1 28.9 -18.7 20.4" fill="none" stroke="#9b3fb0" stroke-width="4.25" stroke-linecap="round"/></g><g transform="translate(140,55) rotate(-45)"><circle cx="0" cy="0" r="12.75" fill="#9b3fb0"/><path d="M -25.5 -11.9 Q -5.1 -28.9 18.7 -20.4" fill="none" stroke="#9b3fb0" stroke-width="4.25" stroke-linecap="round"/><path d="M 25.5 11.9 Q 5.1 28.9 -18.7 20.4" fill="none" stroke="#9b3fb0" stroke-width="4.25" stroke-linecap="round"/></g><g transform="translate(95,150) rotate(-45)"><circle cx="0" cy="0" r="12.75" fill="#9b3fb0"/><path d="M -25.5 -11.9 Q -5.1 -28.9 18.7 -20.4" fill="none" stroke="#9b3fb0" stroke-width="4.25" stroke-linecap="round"/><path d="M 25.5 11.9 Q 5.1 28.9 -18.7 20.4" fill="none" stroke="#9b3fb0" stroke-width="4.25" stroke-linecap="round"/></g>
+  </g>
+</svg>

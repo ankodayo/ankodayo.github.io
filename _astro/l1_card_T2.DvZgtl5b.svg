@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2.6in" height="2.73in" viewBox="0 0 200 210">
+  <!-- L1 card: T2 (TRIGGER) -->
+  <rect width="200" height="210" fill="#faf5ec"/>
+  <text x="12" y="20" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#3452c9">T2</text>
+  <g transform="translate(15,10) scale(0.85)">
+<line x1="100" y1="18" x2="100" y2="192" stroke="#3452c9" stroke-width="4" stroke-dasharray="2,8" opacity="0.65"/><path d="M 58.0 42.0 Q 40.4 52.9 26.0 58.0 Q 40.4 63.1 58.0 74.0 A 16 16 0 1 0 58.0 42.0 Z" fill="#3452c9" opacity="1"/><circle cx="58.8" cy="52.9" r="6.4" fill="#faf5ec" opacity="1"/><path d="M 66.8 41.2 Q 58.0 35.6 46.0 42.3" fill="none" stroke="#3452c9" stroke-width="3" stroke-linecap="round" opacity="1"/><path d="M 142.0 136.0 Q 159.6 146.9 174.0 152.0 Q 159.6 157.1 142.0 168.0 A 16 16 0 1 1 142.0 136.0 Z" fill="#3452c9" opacity="1"/><circle cx="141.2" cy="146.9" r="6.4" fill="#faf5ec" opacity="1"/><path d="M 133.2 135.2 Q 142.0 129.6 154.0 136.3" fill="none" stroke="#3452c9" stroke-width="3" stroke-linecap="round" opacity="1"/>
+  </g>
+</svg>

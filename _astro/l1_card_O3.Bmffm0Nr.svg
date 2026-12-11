@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2.6in" height="2.73in" viewBox="0 0 200 210">
+  <!-- L1 card: O3 (OUTCOME) -->
+  <rect width="200" height="210" fill="#faf5ec"/>
+  <text x="12" y="20" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#d9930a">O3</text>
+  <g transform="translate(15,10) scale(0.85)">
+<path d="M 18 55 Q 34.5 42 51 46 Q 67.5 68 84 64 Q 100.5 42 117 46 Q 133.5 68 150 64 Q 166.5 42 183 46 " fill="none" stroke="#d9930a" stroke-width="7" stroke-linecap="round"/><path d="M 18 105 Q 34.5 92 51 96 Q 67.5 118 84 114 Q 100.5 92 117 96 Q 133.5 118 150 114 Q 166.5 92 183 96 " fill="none" stroke="#d9930a" stroke-width="7" stroke-linecap="round"/><path d="M 18 155 Q 34.5 142 51 146 Q 67.5 168 84 164 Q 100.5 142 117 146 Q 133.5 168 150 164 Q 166.5 142 183 146 " fill="none" stroke="#d9930a" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>

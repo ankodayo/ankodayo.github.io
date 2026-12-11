@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2.6in" height="2.73in" viewBox="0 0 200 210">
+  <!-- L1 card: M1 (FAMILY MOVE) -->
+  <rect width="200" height="210" fill="#faf5ec"/>
+  <text x="12" y="20" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#e8621f">M1</text>
+  <g transform="translate(15,10) scale(0.85)">
+<path d="M 22 195 C 18 165, 22 145, 42 130 C 55 120, 62 112, 66 100 C 70 112, 64 122, 52 134 C 36 148, 32 168, 36 192 Z" fill="#e8621f"/><circle cx="70" cy="94" r="10" fill="#e8621f"/><line x1="70" y1="94" x2="91.3" y2="99.7" stroke="#e8621f" stroke-width="7" stroke-linecap="round"/><line x1="70" y1="94" x2="91.7" y2="90.2" stroke="#e8621f" stroke-width="7" stroke-linecap="round"/><line x1="70" y1="94" x2="88.0" y2="81.4" stroke="#e8621f" stroke-width="7" stroke-linecap="round"/><circle cx="128" cy="60" r="26" fill="#e8621f"/><path d="M 96 56 Q 102 44 96 32" fill="none" stroke="#e8621f" stroke-width="3" stroke-linecap="round" opacity="0.85"/><path d="M 102 52 Q 108 40 102 28" fill="none" stroke="#e8621f" stroke-width="3" stroke-linecap="round" opacity="0.6499999999999999"/><path d="M 108 47 Q 114 35 108 23" fill="none" stroke="#e8621f" stroke-width="3" stroke-linecap="round" opacity="0.44999999999999996"/>
+  </g>
+</svg>
